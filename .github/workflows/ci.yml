@@ -91,5 +91,5 @@ jobs:
 
       - name: Audit dependencies
         run: |
-          uv export --format requirements-txt --no-hashes > /tmp/requirements.txt
+          uv export --no-hashes --no-emit-project > /tmp/requirements.txt
           uv run --with pip-audit pip-audit -r /tmp/requirements.txt
