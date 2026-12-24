@@ -1,5 +1,12 @@
 # Sketchwright
 
+<p align="center">
+  <a href="./brag-output/brag-readme.mp4">
+    <img src="./brag-output/teaser.gif" alt="Sketchwright launch video preview" width="100%" />
+  </a>
+</p>
+
+
 > Deterministic Excalidraw diagram agent, layout engine, and Model Context Protocol (MCP) server.
 
 **Status:** Beta (v0.1.0). Fully functional MCP server, standalone Python engine, and CLI; production-ready for automated diagram generation.
