@@ -16,8 +16,6 @@
 [![MCP Specification](https://img.shields.io/badge/MCP-2.3.0-green.svg)](https://modelcontextprotocol.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Version](https://img.shields.io/badge/version-0.1.0-orange.svg)](./CHANGELOG.md)
-<!-- TODO[L2-02]: activate PyPI badge in header row once initial v0.1.0 release is published to pypi.org (owner: Maintainer) -->
-
 ---
 
 ## Quick Facts
@@ -494,3 +492,5 @@ All pull requests must pass formatting (`ruff format`), linting (`ruff check`), 
 Distributed under the **MIT License**. See [`LICENSE`](./LICENSE) for the full text.
 
 Copyright (c) 2026 Sketchwright Contributors.
+
+> **Distribution note:** Not yet published to PyPI; install from source in this repository.
