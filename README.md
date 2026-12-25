@@ -9,15 +9,13 @@
 
 > Deterministic Excalidraw diagram agent, layout engine, and Model Context Protocol (MCP) server.
 
-**Status:** Beta (v0.1.0). Fully functional MCP server, standalone Python engine, and CLI; production-ready for automated diagram generation.
+**Status:** Beta (v0.1.0). Fully functional MCP server, standalone Python engine, and CLI; configured for deployment for automated diagram generation.
 
-[![CI](https://github.com/manoj-025/sketchwright-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/manoj-025/sketchwright-mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/themanoj-025/sketchwright-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/themanoj-025/sketchwright-mcp/actions/workflows/ci.yml)
 [![Python Version](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/)
 [![MCP Specification](https://img.shields.io/badge/MCP-2.3.0-green.svg)](https://modelcontextprotocol.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Version](https://img.shields.io/badge/version-0.1.0-orange.svg)](./CHANGELOG.md)
-
-<!-- TODO[L2-01]: capture a terminal recording or Excalidraw canvas screenshot (~1200px wide, showing architecture diagram export); draft alt text: "Terminal executing sketchwright generate and Excalidraw UI rendering web architecture diagram" (owner: Maintainer) -->
 <!-- TODO[L2-02]: activate PyPI badge in header row once initial v0.1.0 release is published to pypi.org (owner: Maintainer) -->
 
 ---
@@ -58,7 +56,7 @@ Generate a complete, editable Excalidraw diagram scene in fewer than five steps:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/manoj-025/sketchwright-mcp.git
+git clone https://github.com/themanoj-025/sketchwright-mcp.git
 cd sketchwright-mcp
 
 # 2. Install dependencies with uv
@@ -72,7 +70,7 @@ uv run sketchwright generate examples/architecture.json -o architecture.excalidr
 
 ```powershell
 # 1. Clone the repository
-git clone https://github.com/manoj-025/sketchwright-mcp.git
+git clone https://github.com/themanoj-025/sketchwright-mcp.git
 Set-Location sketchwright-mcp
 
 # 2. Install dependencies with uv
@@ -144,7 +142,7 @@ You can drag and drop `architecture.excalidraw` directly into [Excalidraw.com](h
 
 ```bash
 # Clone the repository
-git clone https://github.com/manoj-025/sketchwright-mcp.git
+git clone https://github.com/themanoj-025/sketchwright-mcp.git
 cd sketchwright-mcp
 
 # Install dependencies into isolated virtual environment
@@ -155,7 +153,7 @@ uv sync --all-groups
 
 ```bash
 # Clone and install in editable mode with development dependencies
-git clone https://github.com/manoj-025/sketchwright-mcp.git
+git clone https://github.com/themanoj-025/sketchwright-mcp.git
 cd sketchwright-mcp
 python -m venv .venv
 # Activate environment (POSIX: source .venv/bin/activate | Windows: .venv\Scripts\Activate.ps1)
