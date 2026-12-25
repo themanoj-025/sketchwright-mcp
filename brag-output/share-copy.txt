@@ -1,3 +1,0 @@
-Sketchwright: Deterministic Excalidraw diagram agent, layout engine, and Model Context Protocol (MCP) server.
-
-https://github.com/themanoj-025/sketchwright-mcp
